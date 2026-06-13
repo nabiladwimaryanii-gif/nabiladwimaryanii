@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --sage-dark: #4A5D4E;
+    --sage-primary: #708272;
+    --sage-light: #A3B19B;
+    --sage-bg: #EAECE8;
+    --dark-text: #2C3530;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-text);
+    background-color: #fafbfa;
+    scroll-behavior: smooth;
+}
+
+/* ==================== STYLING NAVBAR ==================== */
+.navbar-custom {
+    background-color: var(--sage-dark) !important;
+    padding: 15px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    font-size: 22px;
+    color: #ffffff !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar-custom .navbar-brand span {
+    color: var(--sage-light);
+}
+
+.navbar-custom .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-weight: 500;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #ffffff !important;
+    transform: translateY(-1px);
+}
+
+/* Tombol Kontak khusus di Navbar */
+.btn-contact {
+    background-color: var(--sage-light);
+    color: var(--sage-dark) !important;
+    font-weight: 600;
+    border-radius: 20px;
+    padding: 6px 20px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-contact:hover {
+    background-color: transparent;
+    border-color: #ffffff;
+    color: #ffffff !important;
+}
+
+/* ==================== STYLING HERO SECTION ==================== */
+.hero-section {
+    background: linear-gradient(rgba(44, 53, 48, 0.6), rgba(74, 93, 78, 0.7)), 
+                url('images/hero.jpg') no-repeat center center/cover;
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-hero {
+    background-color: var(--sage-light);
+    color: var(--sage-dark);
+    font-weight: 600;
+    padding: 12px 35px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-hero:hover {
+    background-color: #ffffff;
+    color: var(--sage-dark);
+    transform: translateY(-2px);
+}
+
+/* ==================== DESIGN VARIETY (Sisi Kiri Berwarna) ==================== */
+.section-title {
+    font-weight: 700;
+    color: var(--sage-dark);
+    position: relative;
+    display: inline-block;
+    border-left: 5px solid var(--sage-primary);
+    padding-left: 15px;
+}
+
+.section-title.text-center {
+    border-left: none;
+    padding-left: 0;
+}
+
+/* ==================== STYLING PRODUCTS (CARDS) ==================== */
+.card-product {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card-product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1) !important;
+}
+
+.card-product .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-product .card-title {
+    font-weight: 600;
+    color: var(--sage-dark);
+}
+
+.bg-price {
+    background-color: var(--sage-primary);
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 20px;
+}
+
+.btn-view-more {
+    background-color: var(--sage-primary);
+    color: #ffffff;
+    font-weight: 500;
+    padding: 10px 30px;
+    border-radius: 25px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-view-more:hover {
+    background-color: var(--sage-dark);
+    color: #ffffff;
+}
+
+/* ==================== STYLING TESTIMONI ==================== */
+.section-testi {
+    background-color: var(--sage-bg);
+}
+
+.testi-box {
+    border-top: 4px solid var(--sage-primary);
+}
+
+.testi-avatar {
+    width: 45px;
+    height: 45px;
+    background-color: var(--sage-primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* ==================== MODAL STYLING (KONTAK) ==================== */
+.header-modal-custom {
+    background-color: var(--sage-dark);
+}
+
+.input-custom:focus {
+    border-color: var(--sage-primary);
+    box-shadow: 0 0 0 0.25rem rgba(112, 130, 114, 0.25);
+}
+
+.btn-submit-modal {
+    background-color: var(--sage-dark);
+    color: #ffffff;
+    font-weight: 600;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.btn-submit-modal:hover {
+    background-color: #38463b;
+    color: #ffffff;
+}
+
+/* ==================== STYLING FOOTER ==================== */
+footer {
+    background-color: var(--sage-dark);
+    border-top: 3px solid var(--sage-dark);
+}

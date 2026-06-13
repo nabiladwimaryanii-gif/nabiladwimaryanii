@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ASAM MANIS - Kelezatan cita rasa global</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Assets/assets/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Asam<span>Manis</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=
+            "#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ms-4" href="#profil">Profil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ms-4" href="#produk">Produk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ms-4" href="#testimoni">Testimoni</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-contact ms-4" data-bs-toggle="modal" data-bs-target=
+                        "#contactModal">Kontak Kami</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="container text-center text-white">
+            <h1 class="display-4 fw-bold">Sensasi Buah Lokal, Cita Rasa Global</h1>
+            <p class="lead">Harmoni segar buah pilihan dengan siraman saus rujak dan asinan khas nusantara</p>
+            <a href="#produk" class="btn btn-hero mt-3">Jelajahi Menu</a>
+        </div>
+    </section>
+
+    <section id="profil" class="py-5 section-profil">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="ratio ratio-4x3 shadow rounded overflow-hidden">
+                        <img src="Assets/assets/Buah &  Sayur.jpg" alt="Tentang Kami" class="img-fluid object-fit-cover">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="section-title">Profil Asam Manis</h2>
+                    <p class="mt-4"><strong>Asam Manis</strong> adalah warisan kuliner Indonesia
+                         melalui dua hidangan ikonik: Rujak dan Asinan. Kami mengkurasi buah-buahan lokal kualitas terbaik, lalu 
+                         membalutnya dengan racikan bumbu khas daerah yang terjaga keasliannya. Visi kami sederhana: menghadirkan 
+                         kesegaran yang jujur dan autentik. Baik itu sensasi pedas-manis rujak ulek atau kesegaran kuah asinan yang
+                         menggugah selera, setiap sajian kami adalah bentuk apresiasi terhadap kekayaan rasa nusantara.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produk" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-center">Varian Menu Andalan</h2>
+                <p class="text-muted">Pilihan menu terpopuler yang wajib Anda coba</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-product h-100 shadow-sm">
+                        <img src="Assets/assets/Rujak Cingur.webp" class="card-img-top" alt="Rujak Indonesia">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">RUJAK CINGUR</h5>
+                            <p class="card-text text-muted">makanan khas Jawa Timur yang memadukan irisan cingur
+                                 (moncong sapi) yang kenyal dengan berbagai sayuran, buah-buahan segar, tahu, tempe,
+                                  dan lontong.</p>
+                            <span class="badge bg-price">Rp 35.000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-product h-100 shadow-sm">
+                        <img src="Assets/assets/rujak gula merah.jpg" class="card-img-top" alt="Rujak Indonesia">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">RUJAK GULA MERAH</h5>
+                            <p class="card-text text-muted">Kombinasi mangga, nanas, jambu dan buah lainnya. 
+                                Dengan khas bumbu gula merah yang di ulek dengan butiran kacang tanah,
+                                 rasa pedas, asam, manis berpadu menjadi satu sangat segar.</p>
+                            <span class="badge bg-price">Rp 20.000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-product h-100 shadow-sm">
+                        <img src="Assets/assets/asinan bogor.webp" class="card-img-top" alt="Rujak Indonesia">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">ASINAN BOGOR</h5>
+                            <p class="card-text text-muted">kuliner khas Jawa Barat berupa potongan buah atau 
+                                sayur segar yang disiram kuah cabai cair berwarna merah dengan cita rasa pedas,
+                                 manis, dan asam cuka yang segar.</p>
+                            <span class="badge bg-price">Rp 28.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn btn-view-more" type="button" data-bs-toggle="collapse" data-bs-target="#moreProducts" aria-expanded="false" aria-controls="moreProducts" id="btnToggleProducts">
+                    Lihat Menu Selengkapnya
+                </button>
+            </div>
+
+            <div class="collapse mt-4" id="moreProducts">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card card-product h-100 shadow-sm">
+                            <img src="Assets/assets/Rujak Kuah Pindang.jpg" class="card-img-top" alt="Rujak Indonesia">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">RUJAK KUAH PINDANG</h5>
+                                <p class="card-text text-muted">Rujak Kuah Pindang adalah kuliner khas Bali berupa 
+                                    irisan buah segar yang disiram dengan kuah kaldu ikan. Kuah ini dibuat dari rebusan
+                                     ikan pindang yang dibumbui terasi, cabai, garam dan kaldu ikan yang membuat rasa segar.</p>
+                                <span class="badge bg-price">Rp 25.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card-product h-100 shadow-sm">
+                            <img src="Assets/assets/rujak bebek.jpg" class="card-img-top" alt="Rujak Indonesia">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">RUJAK BEBEG</h5>
+                                <p class="card-text text-muted">Bahan utamanya menggunakan mangga muda, pisang batu (klutuk), 
+                                    bengkuang, kedondong, ubi jalar, dan jambu air. Buah-buah tersebut ditumbuk bersama bumbu 
+                                    seperti cabai & sedikit air asam jawa.</p>
+                                <span class="badge bg-price">Rp 15.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card-product h-100 shadow-sm">
+                            <img src="Assets/assets/Jambu Kristal Bumbu Kering.jpg" class="card-img-top" alt="Rujak Indonesia">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">JAMBU KRISTAL BUMBU KERING</h5>
+                                <p class="card-text text-muted">potongan jambu kristal renyah yang dinikmati dengan taburan bubuk 
+                                    cabai, garam, gula, dan bubuk asam. Kombinasi ini memberikan sensasi rasa pedas, asam, dan manis
+                                     yang intens tanpa membuat buah menjadi berair.</p>
+                                <span class="badge bg-price">Rp 20.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card-product h-100 shadow-sm">
+                            <img src="Assets/assets/rujak kangkung.jpg" class="card-img-top" alt="Rujak Indonesia">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">RUJAK KANGKUNG KHAS INDO</h5>
+                                <p class="card-text text-muted">hidangan ini menggunakan kangkung segar yang direbus dadakan (dijaga 
+                                    agar tetap hijau dan renyah) sebagai bahan utamanya, terkadang ditambah tauge atau tahu sumedang. 
+                                    Keunikan paling menonjol terletak pada sambal asemnya yang cair dan beraroma kuat.</p>
+                                <span class="badge bg-price">Rp 20.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card-product h-100 shadow-sm">
+                            <img src="Assets/assets/Rujak Bulung.jpg" class="card-img-top" alt="Rujak Indonesia">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">RUJAK BULUNG</h5>
+                                <p class="card-text text-muted">rasa gurih-amis kaldu ikan dengan aroma terasi yang kuat, yang memberikan 
+                                    sensasi segarnya laut dalam setiap gigitan. Sering kali disajikan dengan taburan kacang tanah sangrai
+                                     atau parutan kelapa untuk menambah tekstur.</p>
+                                <span class="badge bg-price">Rp 25.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card-product h-100 shadow-sm">
+                            <img src="Assets/assets/Asinan Kiamboy.jpg" class="card-img-top" alt="Rujak Indonesia">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">ASINAN KIAMBOY KHAS INDONESIA</h5>
+                                <p class="card-text text-muted">asinan modern yang memadukan potongan buah segar dengan kuah unik yang terbuat
+                                     dari bahan utama kiamboy (manisan buah plum kering khas Tionghoa). Rasa asam murni keluar dari rendaman buah kiamboy.</p>
+                                <span class="badge bg-price">Rp 35.000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="py-5 section-testi">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Apa Kata Pelanggan Kami</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testi-box p-4 rounded bg-white shadow-sm h-100">
+                        <p class="text-muted italic">"Baru pertama kali coba Rujak kuah pindang di sini dan langsung ketagihan! buahnya
+                             segar dan bumbunya pas banget di lidah aku, best deh asam manis."</p>
+                        <div class="d-flex align-items-center mt-4">
+                            <div class="testi-avatar me-3">A</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Amanda Putri</h6>
+                                <small class="text-muted">Food Blogger</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testi-box p-4 rounded bg-white shadow-sm h-100">
+                        <p class="text-muted italic">"Semua salad disini oke banget, aku ga pernah bosen buat cobain semua rujak yang ada di 
+                            ASAM MANIS, rasanya unik, apalagi Bulung best, ditunggu menu baru min"</p>
+                        <div class="d-flex align-items-center mt-4">
+                            <div class="testi-avatar me-3">B</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Karen Mcclaer</h6>
+                                <small class="text-muted">Pelanggan Setia</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testi-box p-4 rounded bg-white shadow-sm h-100">
+                        <p class="text-muted italic">"Sangat recommended buat acara keluarga.Baru nemu yang ngejual makanan sehat 
+                            begini, Kemasannya rapi, bersih, dan pengiriman super aman. Rasanya bintang lima!"</p>
+                        <div class="d-flex align-items-center mt-4">
+                            <div class="testi-avatar me-3">D</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Nanakoot</h6>
+                                <small class="text-muted">Wirausahawan</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <!-- Kolom 1: Identitas Usaha -->
+            <div class="col-md-4 mb-4 mb-md-0">
+                <h5 class="fw-bold">Asam Manis</h5>
+                <p>Menyajikan kesegaran buah lokal dengan cita rasa autentik nusantara. Kami berkomitmen memberikan kualitas terbaik dalam setiap sajian.</p>
+            </div>
+
+            <!-- Kolom 2: Tautan Navigasi -->
+            <div class="col-md-4 mb-4 mb-md-0">
+                <h5 class="fw-bold">Navigasi</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="#profil" class="text-white text-decoration-none">Profil</a></li>
+                    <li><a href="#produk" class="text-white text-decoration-none">Produk</a></li>
+                    <li><a href="#testimoni" class="text-white text-decoration-none">Testimoni</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 3: Informasi Kontak -->
+            <div class="col-md-4">
+                <h5 class="fw-bold">Kontak Kami</h5>
+                <p>Email: AsaManis@gmail.com<br>WhatsApp: +62 858-9298-7984</p>
+                <div class="mt-3">
+                    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i> Instagram: @AsaManis</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hak Cipta -->
+        <div class="text-center mt-5 pt-3 border-top border-secondary">
+            <p class="mb-0">&copy; 2026 Asam Manis. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-dark">
+                <div class="modal-header header-modal-custom text-white">
+                    <h5 class="modal-title id="contactModalLabel fw-bold">Hubungi Kontak Kami</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-shadow="none" data-bs-zip="close" data-bs-toggle="modal" data-bs-target="#contactModal" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form action="#" method="POST" onsubmit="return false;">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-semibold">Nama Lengkap</label>
+                            <input type="text" class="form-control input-custom" id="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">Alamat Email</label>
+                            <input type="email" class="form-control input-custom" id="email" placeholder="nama@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="whatsapp" class="form-label fw-semibold">Nomor WhatsApp</label>
+                            <input type="tel" class="form-control input-custom" id="whatsapp" placeholder="08XXXXXXXXXX" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-semibold">Pesan / Detail Pesanan</label>
+                            <textarea class="form-control input-custom" id="message" rows="4" placeholder="Tuliskan pesan atau rencana pesanan Anda di sini..." required></textarea>
+                        </div>
+                        <div class="d-grid mt-4">
+                            <button type="submit" class="btn btn-submit-modal">Kirim Pesan via WhatsApp</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const btnToggle = document.getElementById('btnToggleProducts');
+        const collapsable = document.getElementById('moreProducts');
+        collapsable.addEventListener('hidden.bs.collapse', function () {
+            btnToggle.innerHTML = "Lihat Menu Selengkapnya";
+        });
+        collapsable.addEventListener('shown.bs.collapse', function () {
+            btnToggle.innerHTML = "Sembunyikan Menu";
+        });
+    </script>
+</body>
+</html>
